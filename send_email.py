@@ -20,5 +20,5 @@ if day_of_week == 1:
     with smtplib.SMTP("smtp.gmail.com") as connection:
         connection.starttls()
         connection.login(user=my_email, password=password)
-        connection.sendmail(from_addr=my_email, to_addrs="rakeshowda36@gmail.com",
+        connection.sendmail(from_addr=my_email, to_addrs="rakesh.bk@jyothyit.ac.in",
                             msg=f"subject:Motivational Quote\n\n{random_quote}")
