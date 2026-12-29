@@ -1,4 +1,4 @@
-name: Automated Email Sender
+name: send_email.py
 
 on:
   # Runs every day at 8:00 AM UTC (1:30 PM IST)
